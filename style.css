@@ -1,0 +1,232 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-image: url(pozadina.png);
+    background-size: cover;        
+    background-position: center;   
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    }
+
+    html, body {
+        height: 100%;
+        margin: 0;
+    }   
+
+header {
+    background-color: olive;
+    color: gold;
+    padding: 15px;
+    text-align: center;
+}
+section{
+    text-align: center;
+    color: gold;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: gold;
+    text-decoration: none;
+    padding: 5px 10px;
+    transition: 0.3s    ;
+}
+
+nav ul li a:hover {
+    background-color: gold;
+    border-radius: 20px;
+
+}
+
+nav a:hover {
+    color: whitesmoke ;
+}
+
+main {
+    padding: 20px;
+}
+
+.usluge li {
+    background: olive;
+    margin: 8px;
+    padding: 10px;
+}
+
+.services-section {
+    max-width: 900px;   
+    margin: 0 auto;    
+    text-align: center;
+    color: gold;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    }
+
+.leva,
+.desna {
+    width: 240px;
+    height: auto;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+
+.leva:hover,
+.desna:hover {
+    transform: scale(1.08);
+}
+
+.leva {
+    margin-left: 20px;
+}
+
+.desna {
+    margin-right: 20px;
+}
+  
+
+.kontakt {
+    min-height: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+form {
+    background: olive;
+    padding: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+input:focus, textarea:focus {
+    border: 2px solid olive;
+    outline: none;
+}
+
+button {
+    background-color: olive;
+    color: gold;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: olive;
+}
+
+footer {
+    background-color: olive;
+    color: gold;
+    text-align: center;
+    padding: 10px;
+    margin-top: auto;
+}
+
+.Kontaktirajte-nas h2{
+text-align: center;
+}
+
+.image-section {
+    display: flex;
+    margin: 0 auto;
+    padding: 30px;
+    max-width: 900px;
+    gap: 30px;
+  }
+  
+  .image-section img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+  }
+  
+  .image-section img:hover {
+    transform: scale(1.08);
+  }
+
+  @media (max-width: 760px) {
+
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    form {
+        max-width: 90%;
+    }
+
+    main, section {
+        padding: 15px;
+    }
+}
+
+.padajuci {
+    position: relative;
+    display: inline-block;
+    margin: 0 auto;
+}
+
+.padajuci-btn {
+    background-color: olive;
+    color: gold;
+    border: none;
+    padding: 15px 30px;
+    font-size: 22px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+.padajuci-menu {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    display: none;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 250px;
+}
+
+.padajuci-menu li {
+    background-color: olive;
+    color: gold;
+    padding: 12px;
+    margin: 5px 0;
+    border-radius: 15px;
+}
+
+.padajuci-menu li:hover {
+    background-color: gold;
+    color: whitesmoke;
+}
+
+.padajuci:hover .padajuci-menu {
+    display: block;
+}
+
+
+  
+
